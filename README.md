@@ -1,2 +1,2 @@
 # Krypto-Senora
-# I am learning how to use github
+# I am learning how to use github with ogazboiz
